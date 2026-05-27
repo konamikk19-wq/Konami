@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Netflix App",
+  "description": "A high-fidelity Netflix experience with movie exploration, watchlist tracking, simulated streaming playback, and Gemini AI interactive recommendation oracle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
